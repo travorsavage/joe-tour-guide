@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan a trip | JOE Tour Guide</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="booking.js"></script></head>
+<body><main><h1>JOE Tour Guide</h1>
+<nav aria-label="Featured trips"><a href="?package=explorer">Maasai Mara</a><a href="?package=beach">Diani Beach</a><a href="?package=naivasha">Lake Naivasha</a></nav>
+<p id="status" role="status"></p><form id="booking-form" autocomplete="off" onsubmit="return false;">
+      <div class="booking-shell">
+
+        <!-- LEFT: contact request -->
+        <div class="booking-card">
+
+          <div class="form-step active" data-step="1">
+            <h2>Plan a trip</h2>
+            <p class="step-desc">Demo only. Use example details. Nothing is sent or saved by this page.</p>
+
+            <div class="field-grid">
+              <div class="field"><label for="full-name">Full name</label><input id="full-name" type="text" placeholder="Jane Traveller" required><span class="field-error">Please enter your name.</span></div>
+              <div class="field"><label for="email">Email address</label><input id="email" type="email" placeholder="you@email.com" required><span class="field-error">Please enter a valid email.</span></div>
+            </div>
+            <div class="field-grid">
+              <div class="field"><label for="phone">Phone number</label><input id="phone" type="tel" placeholder="+254 7xx xxx xxx" required><span class="field-error">Please enter your phone number.</span></div>
+              <div class="field"><label for="start-date">Preferred start date</label><input id="start-date" type="date"></div>
+            </div>
+            <div class="field-grid">
+              <div class="field">
+                <label>Trip you're interested in</label>
+                <select aria-label="Trip" id="pkg-select" required>
+                  <option value="" disabled selected>Choose a trip</option>
+                  <option value="naivasha">Naivasha Weekend</option>
+                  <option value="mombasa">Mombasa</option>
+                  <option value="ndunda">Camp Ndunda Day Trip</option>
+                  <option value="explorer">Maasai Mara Safari</option>
+                  <option value="beach">Diani Beach Escape</option>
+                  <option value="combo">Kilimanjaro &amp; Coast</option>
+                  <option value="custom">Custom Adventure</option>
+                  <option value="carhire">Car Hire — Nissan Note e-Power</option>
+                </select>
+                <span class="field-error">Please choose a trip.</span>
+              </div>
+              <div class="field">
+                <label>Guests</label>
+                <div class="stepper">
+                  <button type="button" aria-label="Remove guest" id="guest-minus">−</button>
+                  <span id="guest-count">2</span>
+                  <button type="button" aria-label="Add guest" id="guest-plus">+</button>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <label>Anything else we should know? (optional)</label>
+              <textarea aria-label="Notes" id="notes" placeholder="Dietary needs, celebration dates, accessibility requirements…"></textarea>
+            </div>
+            <div class="form-nav">
+              <span></span>
+              <button type="button" class="btn btn-gold" id="send-request">Check my request</button>
+            </div>
+          </div>
+
+          <!-- CONFIRMATION -->
+          <div class="form-step" data-step="2">
+            <div class="confirm-wrap">
+              <div class="check-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg></div>
+              <h2>Preview complete</h2>
+              <p>No request was sent. This demo checks your entries locally.</p>
+
+              <div class="confirm-actions" style="margin-top:30px;">
+                
+                <button type="button" id="new-booking" class="btn btn-ghost-dark">Start again</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        </div></form></main></body></html>
